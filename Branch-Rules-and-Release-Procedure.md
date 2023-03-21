@@ -1,9 +1,9 @@
 ## Branch Rules
 
 - main
- - released codebase
+  - released codebase
 - develop
- - codebase which is in development
+  - codebase which is in development
 
 ## Release Procedure
 
